@@ -37,6 +37,7 @@ jobs:
     - scan-and-evaluate
     with:
       input-data: ${{ needs.scan-and-evaluate.outputs.policy-subject }}
-      checkpoint-type: workflow
+      checkpoint-type: job
+      checkpoint-name: policy-gate
       checkpoint-position: exit
   
